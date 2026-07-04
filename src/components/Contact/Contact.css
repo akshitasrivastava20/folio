@@ -1,0 +1,328 @@
+/* ==========================================
+   Contact Section
+========================================== */
+
+.contact {
+
+    position: relative;
+    overflow: hidden;
+
+    width: min(1100px, 92%);
+    margin: 7rem auto 2rem;
+
+    padding: 4rem 3rem;
+
+    text-align: center;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: 32px;
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow: var(--shadow);
+
+    isolation: isolate;
+}
+
+/* ==========================================
+   Floating Background Blobs
+========================================== */
+
+.contact::before,
+.contact::after {
+
+    content: "";
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(80px);
+
+    opacity: .25;
+
+    z-index: -1;
+
+    animation: floatBlob 10s ease-in-out infinite;
+}
+
+.contact::before {
+
+    width: 250px;
+    height: 250px;
+
+    background: #3B82F6;
+
+    top: -80px;
+    left: -70px;
+}
+
+.contact::after {
+
+    width: 220px;
+    height: 220px;
+
+    background: #8B5CF6;
+
+    bottom: -80px;
+    right: -60px;
+
+    animation-delay: 4s;
+}
+
+@keyframes floatBlob {
+
+    0%,100%{
+
+        transform: translate(0,0);
+    }
+
+    50%{
+
+        transform: translate(30px,-25px);
+    }
+
+}
+
+/* ==========================================
+   Heading
+========================================== */
+
+.contact h2 {
+
+    font-size: clamp(3rem, 6vw, 4.5rem);
+
+    font-weight: 800;
+
+    margin-bottom: 1rem;
+
+    background: linear-gradient(
+        90deg,
+        #3B82F6,
+        #8B5CF6,
+        #EC4899
+    );
+
+    background-size: 300%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    animation: gradientMove 6s linear infinite;
+}
+
+@keyframes gradientMove {
+
+    from {
+
+        background-position: 0%;
+    }
+
+    to {
+
+        background-position: 300%;
+    }
+
+}
+
+.contact p {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    color: var(--secondary);
+
+    font-size: 1.05rem;
+
+    line-height: 1.9;
+}
+
+/* ==========================================
+   Links
+========================================== */
+
+.contact-links {
+
+    margin-top: 3rem;
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 1.3rem;
+}
+
+.contact-links a {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: .8rem;
+
+    padding: 15px 24px;
+
+    border-radius: 18px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    background: rgba(255,255,255,.05);
+
+    border: 1px solid var(--border);
+
+    color: var(--text);
+
+    transition: .35s ease;
+
+    backdrop-filter: blur(10px);
+}
+
+.contact-links a svg {
+
+    font-size: 1.4rem;
+
+    transition: .35s;
+}
+
+/* ==========================================
+   Individual Brand Colors
+========================================== */
+
+.email svg {
+
+    color: #EA4335;
+}
+
+.github svg {
+
+    color: #24292F;
+}
+
+.linkedin svg {
+
+    color: #0A66C2;
+}
+
+.resume svg {
+
+    color: #2563EB;
+}
+
+/* ==========================================
+   Hover
+========================================== */
+
+.contact-links a:hover {
+
+    transform:
+        translateY(-8px)
+        scale(1.05);
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.15);
+
+    border-color: var(--accent);
+}
+
+.contact-links a:hover svg {
+
+    transform:
+        scale(1.2)
+        rotate(10deg);
+
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+.footer-bottom {
+
+    margin-top: 3rem;
+
+    padding-top: 2rem;
+
+    border-top: 1px solid var(--border);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 1rem;
+
+    color: var(--secondary);
+
+    font-size: .95rem;
+}
+
+.footer-bottom span {
+
+    color: var(--accent);
+
+    font-weight: 600;
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media (max-width: 900px) {
+
+    .contact {
+
+        padding: 3rem 2rem;
+
+    }
+
+    .footer-bottom {
+
+        justify-content: center;
+
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .contact {
+
+        padding: 2rem 1.5rem;
+
+    }
+
+    .contact-links {
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .contact-links a {
+
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    .contact h2 {
+
+        font-size: 2.7rem;
+    }
+
+}

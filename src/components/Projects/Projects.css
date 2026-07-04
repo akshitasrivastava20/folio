@@ -1,0 +1,290 @@
+/* ==========================================
+   Projects Section
+========================================== */
+
+.projects-section {
+
+    width: min(1150px, 92%);
+    margin: 7rem auto;
+
+}
+
+.projects-section h2 {
+
+    text-align: center;
+
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+
+    color: var(--text);
+
+    margin-bottom: 4rem;
+}
+
+/* ==========================================
+   Container
+========================================== */
+
+.projects-container {
+
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+
+}
+
+/* ==========================================
+   Card
+========================================== */
+
+.project-card {
+
+    display: flex;
+    align-items: center;
+
+    gap: 2.5rem;
+
+    padding: 2rem;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: 28px;
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow: var(--shadow);
+
+    transition: .35s ease;
+
+}
+
+.project-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 20px 45px rgba(0,0,0,.15),
+        0 10px 35px rgba(37,99,235,.18);
+
+}
+
+/* Alternate layout */
+
+.project-card:nth-child(even){
+
+    flex-direction: row-reverse;
+
+}
+
+/* ==========================================
+   Video
+========================================== */
+
+.project-card video{
+
+    width: 48%;
+
+    border-radius: 18px;
+
+    border: 2px solid var(--border);
+
+    object-fit: cover;
+
+    box-shadow:
+        0 15px 30px rgba(0,0,0,.18);
+
+}
+
+/* ==========================================
+   Content
+========================================== */
+
+.project-content{
+
+    flex: 1;
+
+}
+
+.project-content h3{
+
+    font-size: 2rem;
+
+    color: var(--text);
+
+    margin-bottom: 1rem;
+
+}
+
+.project-content p{
+
+    color: var(--secondary);
+
+    line-height: 1.8;
+
+    margin-bottom: 1.8rem;
+
+}
+
+/* ==========================================
+   Tech Stack
+========================================== */
+
+.tech-stack{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:.8rem;
+
+    margin-bottom:2rem;
+
+}
+
+.tech-stack span{
+
+    padding:8px 16px;
+
+    border-radius:50px;
+
+    background:rgba(37,99,235,.12);
+
+    color:var(--accent);
+
+    font-weight:600;
+
+    border:1px solid rgba(37,99,235,.25);
+
+}
+
+/* ==========================================
+   Buttons
+========================================== */
+
+.project-buttons{
+
+    display:flex;
+
+    gap:1rem;
+
+}
+
+.project-buttons a{
+
+    text-decoration:none;
+
+    padding:12px 22px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+/* Live */
+
+.project-buttons a:first-child{
+
+    background:var(--accent);
+
+    color:white;
+
+}
+
+.project-buttons a:first-child:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* Github */
+
+.project-buttons a:last-child{
+
+    border:1px solid var(--border);
+
+    color:var(--text);
+
+}
+
+.project-buttons a:last-child:hover{
+
+    background:var(--accent);
+
+    color:white;
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:900px){
+
+    .project-card{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .project-card:nth-child(even){
+
+        flex-direction:column;
+
+    }
+
+    .project-card video{
+
+        width:100%;
+
+    }
+
+    .tech-stack{
+
+        justify-content:center;
+
+    }
+
+    .project-buttons{
+
+        justify-content:center;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .project-card{
+
+        padding:1.5rem;
+
+    }
+
+    .project-content h3{
+
+        font-size:1.7rem;
+
+    }
+
+    .project-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .project-buttons a{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+}

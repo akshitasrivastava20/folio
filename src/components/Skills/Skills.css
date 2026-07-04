@@ -1,0 +1,232 @@
+/* ==========================================
+   Skills Section
+========================================== */
+
+.skills-section {
+    width: min(1200px, 92%);
+    margin: 6rem auto;
+    overflow: hidden;
+}
+
+.skills-section h2 {
+    text-align: center;
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    color: var(--text);
+    margin-bottom: 1rem;
+}
+
+.skills-section p {
+    text-align: center;
+    color: var(--secondary);
+    font-size: 1.05rem;
+    margin-bottom: 3rem;
+}
+
+/* ==========================================
+   Marquee
+========================================== */
+
+.marquee {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    padding: 20px 0;
+}
+
+/* Fade edges */
+
+.marquee::before,
+.marquee::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 120px;
+    height: 100%;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.marquee::before {
+    left: 0;
+    background: linear-gradient(
+        to right,
+        var(--bg),
+        transparent
+    );
+}
+
+.marquee::after {
+    right: 0;
+    background: linear-gradient(
+        to left,
+        var(--bg),
+        transparent
+    );
+}
+
+/* Moving track */
+
+.marquee-track {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    width: max-content;
+
+    animation: scroll 22s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+/* ==========================================
+   Skill Card
+========================================== */
+
+.skill-card {
+    flex-shrink: 0;
+
+    width: 180px;
+    height: 180px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: 24px;
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow: var(--shadow);
+
+    transition: all .35s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-12px) scale(1.06);
+
+    border-color: var(--accent);
+
+    box-shadow:
+        0 20px 45px rgba(0,0,0,.15),
+        0 10px 30px rgba(37,99,235,.25);
+}
+
+/* ==========================================
+   Icon
+========================================== */
+
+.skill-icon {
+    width: 70px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 1rem;
+}
+
+.skill-icon svg {
+    width: 70px;
+    height: 70px;
+
+    transition: transform .3s ease;
+}
+
+.skill-card:hover .skill-icon svg {
+    transform: rotate(8deg) scale(1.1);
+}
+
+/* ==========================================
+   Skill Name
+========================================== */
+
+.skill-card h3 {
+    color: var(--text);
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    text-align: center;
+}
+
+/* ==========================================
+   Animation
+========================================== */
+
+@keyframes scroll {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 768px) {
+
+    .skill-card {
+
+        width: 150px;
+        height: 150px;
+
+    }
+
+    .skill-icon,
+    .skill-icon svg {
+
+        width: 55px;
+        height: 55px;
+
+    }
+
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 480px) {
+
+    .skills-section {
+
+        margin: 4rem auto;
+
+    }
+
+    .skill-card {
+
+        width: 130px;
+        height: 130px;
+
+    }
+
+    .skill-icon,
+    .skill-icon svg {
+
+        width: 45px;
+        height: 45px;
+
+    }
+
+    .skill-card h3 {
+
+        font-size: .9rem;
+
+    }
+
+}
