@@ -2,32 +2,49 @@ import "./Projects.css";
 
 const projects = [
   {
-    title: "Karuna",
+    title: "Anveshna",
     description:
-      "An AI-powered hospital management system featuring doctor recommendations, report analysis, patient booking, and staff management.",
+      "Anveshna is an anime streaming website that lets you watch your favorite anime 🌸, powered by a scalable backend and streaming API.",
 
-    tech: ["React", "Node.js", "Express", "MongoDB"],
+    tech: ["Next.js",
+"Bun",
+"Hono",
+"Docker",
+"GCP Cloud Run",
+"Fastify",
+"Hono ", "CF Worker Proxy",
+"HLS Streaming",
+"Shadcn UI"],
 
-    video: "/videos/karuna.mp4",
+    video: "https://cdn2.devxoshakya.xyz/folio/anveshna.webm",
 
-    github: "https://github.com/yourusername/karuna",
+    github: "https://github.com/akshitasrivastava20/anveshnahono",
 
-    live: "https://karuna.vercel.app",
+    live: "https://anveshna.akshita.dev/",
   },
 
   {
-    title: "Portfolio",
+    title: "Singularity",
 
     description:
-      "A modern responsive portfolio built with React featuring dark mode, animations, and smooth scrolling.",
+      "Singularity is a RAG-powered academic SaaS platform that automates result analysis and slashes repeated institutional queries by 80–90% across AKTU-affiliated colleges.",
 
-    tech: ["React", "CSS"],
+    tech: ["Next.js",
+"FastAPI",
+"Cloudflare Workers",
+"MongoDB",
+"Prisma",
+"Clerk",
+"DodoPayments",
+"Turborepo",
+"Bun",
+"Shadcn UI"],
 
-    video: "/videos/portfolio.mp4",
+    video: "https://cdn2.devxoshakya.xyz/folio/singularity.webm",
 
-    github: "https://github.com/yourusername/portfolio",
+    github: "https://github.com/akshitasrivastava20/singularity-new-rag",
 
-    live: "https://portfolio.vercel.app",
+    live: "https://s.akshita.dev/",
   },
 ];
 
